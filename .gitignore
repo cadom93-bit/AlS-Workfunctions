@@ -1,0 +1,8 @@
+# Ignore simulation data and charges
+*.dat
+*.charge
+
+# Ignore plots and images
+*.plot
+*.emf
+*.png 

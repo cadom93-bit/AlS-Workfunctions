@@ -1,0 +1,6 @@
+&inputPP
+   prefix   = 'scf'
+   outdir   = './tmp1/'
+   filplot  = 'scf1.charge'
+   plot_num = 0
+/

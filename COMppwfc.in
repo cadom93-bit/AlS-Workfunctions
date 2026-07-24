@@ -1,0 +1,11 @@
+&inputPP
+   prefix = 'scf'
+   outdir = './tmp/'
+   plot_num=11
+   filplot = 'scf.pot'
+/
+
+&plot
+   iflag=3,
+   output_format=5
+/ 

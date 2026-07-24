@@ -1,0 +1,40 @@
+&CONTROL
+  calculation   = 'scf'
+  restart_mode  = 'from_scratch'
+  prefix        = 'scf'
+  outdir        = './tmp1/'
+  pseudo_dir='/mnt/lustre/users/cadom/pseudo/',
+  nstep = 8000
+  etot_conv_thr = 1.0D-6
+  forc_conv_thr = 1.0D-3
+/
+&SYSTEM
+     a     =  3.37400e+00
+    c     =  3.60916e+01
+    ibrav = 4
+    nat   = 4
+    ntyp  = 2
+    ecutwfc = 70
+    ecutrho = 560
+    vdw_corr = 'dft-d3'
+    nosym = .true.
+    occupations = 'smearing',
+    smearing = 'methfessel-paxton',
+    degauss = 0.02,
+/
+&ELECTRONS
+    conv_thr=1d-06,
+    scf_must_converge = .TRUE.
+    electron_maxstep = 8000
+    mixing_beta=0.300d0,
+/
+ATOMIC_SPECIES
+S      32.06600  S.upf
+Al     26.98154  Al.upf
+ATOMIC_POSITIONS {angstrom}
+S      -0.000017   1.947990  16.229410  
+Al      1.687017   0.973980  15.175174  
+Al      1.687017   0.973980  12.603287  
+S      -0.000017   1.947990  11.549051  
+K_POINTS (automatic)
+12 12 1 0 0 0
